@@ -1,12 +1,12 @@
 [gd_scene load_steps=12 format=3 uid="uid://crh0wya5rua77"]
 
-[ext_resource type="Script" path="res://data_draw_id.gd" id="1_2llc1"]
-[ext_resource type="Script" path="res://screen_zoom.gd" id="1_745ha"]
+[ext_resource type="Script" uid="uid://cnjyedoap0b6" path="res://data_draw_id.gd" id="1_2llc1"]
+[ext_resource type="Script" uid="uid://dinvv2oll1ut0" path="res://screen_zoom.gd" id="1_745ha"]
 [ext_resource type="FontFile" uid="uid://cofdusi6aylde" path="res://MiSans-Demibold.ttf" id="3_1i2d2"]
-[ext_resource type="Script" path="res://area_2d.gd" id="3_8f78t"]
-[ext_resource type="Script" path="res://draw_button.gd" id="3_aj3ld"]
-[ext_resource type="Script" path="res://check_box_lock_range.gd" id="3_evves"]
-[ext_resource type="Script" path="res://settings_button.gd" id="5_68gxg"]
+[ext_resource type="Script" uid="uid://bwtu1gqj0r738" path="res://area_2d.gd" id="3_8f78t"]
+[ext_resource type="Script" uid="uid://cg4pec1ouhk77" path="res://draw_button.gd" id="3_aj3ld"]
+[ext_resource type="Script" uid="uid://x7ihofvhx8lw" path="res://check_box_lock_range.gd" id="3_evves"]
+[ext_resource type="Script" uid="uid://uo4xaynlessd" path="res://settings_button.gd" id="5_68gxg"]
 [ext_resource type="Texture2D" uid="uid://b7qdbpsjnqkul" path="res://icons/icon_128x128.png" id="6_gbgvm"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_4813n"]
